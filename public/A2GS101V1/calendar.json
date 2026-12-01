@@ -1,13 +1,5 @@
 [
     {
-        "stage": "Militia II",
-        "number": 0,
-        "date": "2026-11-30",
-        "time": "20:00",
-        "home": "Monk mafia",
-        "away": "GubbelGubbel"
-    },
-    {
         "stage": "Long Swordsman II",
         "number": 0,
         "date": "2026-12-02",
@@ -24,6 +16,14 @@
         "away": "Egalclan"
     },
     {
+        "stage": "Man-at-Arms I",
+        "number": 0,
+        "date": "2026-12-02",
+        "time": "20:00",
+        "home": "FCBearConversion",
+        "away": "Die Halbos"
+    },
+    {
         "stage": "Two-Handed Swordsman II",
         "number": 0,
         "date": "2026-12-02",
@@ -32,12 +32,52 @@
         "away": "Show Me Your Genitours: Tokyo Drift"
     },
     {
+        "stage": "Gruppenphase",
+        "number": 0,
+        "date": "2026-12-02",
+        "time": "22:30",
+        "home": "SvenVonE \u30c4",
+        "away": "SilasU"
+    },
+    {
+        "stage": "Gruppenphase",
+        "number": 0,
+        "date": "2026-12-03",
+        "time": "10:00",
+        "home": "Promiskuitiv",
+        "away": "Bardo"
+    },
+    {
+        "stage": "Two-Handed Swordsman I",
+        "number": 0,
+        "date": "2026-12-04",
+        "time": "18:00",
+        "home": "LM | Shadow Monks",
+        "away": "JoJo_Deen"
+    },
+    {
         "stage": "Long Swordsman II",
         "number": 0,
         "date": "2026-12-04",
         "time": "19:00",
         "home": "Low APM high BMI",
         "away": "No Loom into GG"
+    },
+    {
+        "stage": "Man-at-Arms I",
+        "number": 0,
+        "date": "2026-12-04",
+        "time": "20:00",
+        "home": "Die Deichkicker",
+        "away": "Die Halbos"
+    },
+    {
+        "stage": "Long Swordsman II",
+        "number": 0,
+        "date": "2026-12-06",
+        "time": "20:00",
+        "home": "MediTrans",
+        "away": "OIDA | Chuchich\u00e4stli"
     },
     {
         "stage": "Man-at-Arms II",
