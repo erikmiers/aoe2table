@@ -1,83 +1,11 @@
 [
     {
-        "stage": "Long Swordsman II",
-        "number": 0,
-        "date": "2026-12-02",
-        "time": "19:00",
-        "home": "OIDA | Chuchich\u00e4stli",
-        "away": "Low APM high BMI"
-    },
-    {
-        "stage": "Man-at-Arms I",
-        "number": 0,
-        "date": "2026-12-02",
-        "time": "20:00",
-        "home": "Walls & Camels",
-        "away": "Egalclan"
-    },
-    {
-        "stage": "Man-at-Arms I",
-        "number": 0,
-        "date": "2026-12-02",
-        "time": "20:00",
-        "home": "FCBearConversion",
-        "away": "Die Halbos"
-    },
-    {
-        "stage": "Two-Handed Swordsman II",
-        "number": 0,
-        "date": "2026-12-02",
-        "time": "20:30",
-        "home": "LamerLegion",
-        "away": "Show Me Your Genitours: Tokyo Drift"
-    },
-    {
-        "stage": "Champion",
-        "number": 0,
-        "date": "2026-12-02",
-        "time": "21:00",
-        "home": "NOCTURNA",
-        "away": "Fruity Monks OGs"
-    },
-    {
-        "stage": "Long Swordsman I",
-        "number": 0,
-        "date": "2026-12-02",
-        "time": "21:00",
-        "home": "What are you doing steppe lancer?",
-        "away": "Agents of Chaos 2"
-    },
-    {
         "stage": "Gruppenphase",
         "number": 0,
-        "date": "2026-12-02",
-        "time": "22:30",
-        "home": "SvenVonE \u30c4",
-        "away": "SilasU"
-    },
-    {
-        "stage": "Gruppenphase",
-        "number": 0,
-        "date": "2026-12-03",
-        "time": "10:00",
+        "date": "2026-12-04",
+        "time": "16:00",
         "home": "Promiskuitiv",
-        "away": "Bardo"
-    },
-    {
-        "stage": "Long Swordsman I",
-        "number": 0,
-        "date": "2026-12-03",
-        "time": "19:00",
-        "home": "ZitrusZunft",
-        "away": "LM | Apoplex"
-    },
-    {
-        "stage": "Militia I",
-        "number": 0,
-        "date": "2026-12-03",
-        "time": "19:00",
-        "home": "The FaMau Dynasty",
-        "away": "AluJohn's Kacktapult"
+        "away": "SvenVonE \u30c4"
     },
     {
         "stage": "Two-Handed Swordsman I",
@@ -118,6 +46,14 @@
         "time": "20:00",
         "home": "MediTrans",
         "away": "OIDA | Chuchich\u00e4stli"
+    },
+    {
+        "stage": "Man-at-Arms II",
+        "number": 0,
+        "date": "2026-12-06",
+        "time": "21:00",
+        "home": "LM | Low Elo Legends",
+        "away": "Gubbel Gubbel III"
     },
     {
         "stage": "Man-at-Arms II",
