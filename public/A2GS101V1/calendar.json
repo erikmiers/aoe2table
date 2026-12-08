@@ -1,35 +1,11 @@
 [
     {
-        "stage": "Division 1",
+        "stage": "Champion",
         "number": 0,
-        "date": "2026-12-07",
-        "time": "19:00",
-        "home": "FreakinAndy",
-        "away": "Terz"
-    },
-    {
-        "stage": "Man-at-Arms II",
-        "number": 0,
-        "date": "2026-12-07",
-        "time": "20:00",
-        "home": "Idle Time",
-        "away": "KIV | Blugman und Robin"
-    },
-    {
-        "stage": "Man-at-Arms II",
-        "number": 0,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "time": "20:30",
-        "home": "Team 29 - Rogan",
-        "away": "LM | Low Elo Legends"
-    },
-    {
-        "stage": "Gruppenphase",
-        "number": 0,
-        "date": "2026-12-07",
-        "time": "21:30",
-        "home": "Streiter_Innos",
-        "away": "Wodlapato"
+        "home": "Fruity Monks OGs",
+        "away": "NOC NOC"
     },
     {
         "stage": "Gruppenphase",
@@ -38,6 +14,14 @@
         "time": "21:30",
         "home": "MaumauFTW",
         "away": "GrindyFox Replays"
+    },
+    {
+        "stage": "Man-at-Arms I",
+        "number": 0,
+        "date": "2026-12-09",
+        "time": "19:45",
+        "home": "Walls & Camels",
+        "away": "OIDA | Daddys"
     },
     {
         "stage": "Man-at-Arms I",
@@ -64,11 +48,51 @@
         "away": "Lieblingsgegner"
     },
     {
+        "stage": "Man-at-Arms I",
+        "number": 0,
+        "date": "2026-12-11",
+        "time": "20:00",
+        "home": "Die Deichkicker",
+        "away": "OIDA | Daddys"
+    },
+    {
         "stage": "Two-Handed Swordsman I",
         "number": 0,
         "date": "2026-12-12",
         "time": "18:00",
         "home": "LM | Shadow Monks",
         "away": "bmt_zengarten"
+    },
+    {
+        "stage": "Militia I",
+        "number": 0,
+        "date": "2026-12-13",
+        "time": "13:00",
+        "home": "Noobelite",
+        "away": "Three Idle Vills"
+    },
+    {
+        "stage": "Division 1",
+        "number": 0,
+        "date": "2026-12-13",
+        "time": "18:00",
+        "home": "shiXo",
+        "away": "Wean Dinchester"
+    },
+    {
+        "stage": "Man-at-Arms II",
+        "number": 0,
+        "date": "2026-12-13",
+        "time": "20:00",
+        "home": "Idle Time",
+        "away": "Gubbel Gubbel III"
+    },
+    {
+        "stage": "Long Swordsman II",
+        "number": 0,
+        "date": "2026-12-16",
+        "time": "20:30",
+        "home": "Captain Stublas",
+        "away": "No Loom into GG"
     }
 ]
