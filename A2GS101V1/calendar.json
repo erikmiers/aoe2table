@@ -1,21 +1,5 @@
 [
     {
-        "stage": "Champion",
-        "number": 0,
-        "date": "2026-12-08",
-        "time": "20:30",
-        "home": "Fruity Monks OGs",
-        "away": "NOC NOC"
-    },
-    {
-        "stage": "Gruppenphase",
-        "number": 0,
-        "date": "2026-12-08",
-        "time": "21:30",
-        "home": "MaumauFTW",
-        "away": "GrindyFox Replays"
-    },
-    {
         "stage": "Man-at-Arms I",
         "number": 0,
         "date": "2026-12-09",
@@ -35,9 +19,17 @@
         "stage": "Militia I",
         "number": 0,
         "date": "2026-12-09",
-        "time": "20:30",
+        "time": "20:20",
         "home": "Noobelite",
         "away": "The FaMau Dynasty"
+    },
+    {
+        "stage": "Long Swordsman I",
+        "number": 0,
+        "date": "2026-12-09",
+        "time": "21:30",
+        "home": "LM | Apoplex",
+        "away": "Agents of Chaos 2"
     },
     {
         "stage": "Two-Handed Swordsman II",
@@ -56,12 +48,12 @@
         "away": "OIDA | Daddys"
     },
     {
-        "stage": "Two-Handed Swordsman I",
+        "stage": "Two-Handed Swordsman II",
         "number": 0,
         "date": "2026-12-12",
-        "time": "18:00",
-        "home": "LM | Shadow Monks",
-        "away": "bmt_zengarten"
+        "time": "20:00",
+        "home": "Show Me Your Genitours: Tokyo Drift",
+        "away": "Aktive Stubenhocker"
     },
     {
         "stage": "Militia I",
@@ -90,9 +82,25 @@
     {
         "stage": "Long Swordsman II",
         "number": 0,
+        "date": "2026-12-13",
+        "time": "20:30",
+        "home": "Captain Stublas",
+        "away": "OIDA | Chuchich\u00e4stli"
+    },
+    {
+        "stage": "Long Swordsman II",
+        "number": 0,
         "date": "2026-12-16",
         "time": "20:30",
         "home": "Captain Stublas",
         "away": "No Loom into GG"
+    },
+    {
+        "stage": "Militia I",
+        "number": 0,
+        "date": "2026-12-18",
+        "time": "18:00",
+        "home": "The FaMau Dynasty",
+        "away": "Three Idle Vills"
     }
 ]
