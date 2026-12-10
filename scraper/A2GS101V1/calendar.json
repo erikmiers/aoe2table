@@ -1,37 +1,5 @@
 [
     {
-        "stage": "Man-at-Arms I",
-        "number": 0,
-        "date": "2026-12-09",
-        "time": "19:45",
-        "home": "Walls & Camels",
-        "away": "OIDA | Daddys"
-    },
-    {
-        "stage": "Man-at-Arms I",
-        "number": 0,
-        "date": "2026-12-09",
-        "time": "20:00",
-        "home": "FCBearConversion",
-        "away": "Egalclan"
-    },
-    {
-        "stage": "Militia I",
-        "number": 0,
-        "date": "2026-12-09",
-        "time": "20:20",
-        "home": "Noobelite",
-        "away": "The FaMau Dynasty"
-    },
-    {
-        "stage": "Long Swordsman I",
-        "number": 0,
-        "date": "2026-12-09",
-        "time": "21:30",
-        "home": "LM | Apoplex",
-        "away": "Agents of Chaos 2"
-    },
-    {
         "stage": "Two-Handed Swordsman II",
         "number": 0,
         "date": "2026-12-10",
@@ -46,6 +14,14 @@
         "time": "20:00",
         "home": "Die Deichkicker",
         "away": "OIDA | Daddys"
+    },
+    {
+        "stage": "Long Swordsman I",
+        "number": 0,
+        "date": "2026-12-12",
+        "time": "09:30",
+        "home": "What are you doing steppe lancer?",
+        "away": "ZitrusZunft"
     },
     {
         "stage": "Two-Handed Swordsman II",
@@ -86,6 +62,22 @@
         "time": "20:30",
         "home": "Captain Stublas",
         "away": "OIDA | Chuchich\u00e4stli"
+    },
+    {
+        "stage": "Gruppenphase",
+        "number": 0,
+        "date": "2026-12-13",
+        "time": "21:30",
+        "home": "GrindyFox Replays",
+        "away": "SvenVonE \u30c4"
+    },
+    {
+        "stage": "Militia I",
+        "number": 0,
+        "date": "2026-12-16",
+        "time": "20:20",
+        "home": "Noobelite",
+        "away": "The FaMau Dynasty"
     },
     {
         "stage": "Long Swordsman II",
